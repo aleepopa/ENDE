@@ -1,0 +1,14 @@
+
+#entorno virtual
+.venv/ 
+
+#archivos de python
+__pycache__/
+*.pyc
+
+#configuracion de pycharm
+.idea/
+
+#otros archivos
+.env
+.env.*
