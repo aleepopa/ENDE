@@ -6,7 +6,11 @@ KILOMETROS_POR_MILLA = 1.60934
 
 #variables
 km_maraton = 42.195
+
+#conversión de kilómetros a metros
 metros_maraton = km_maraton * METROS_POR_KILOMETRO
+
+#conversión de kilómetros a millas
 millas_maraton = km_maraton / KILOMETROS_POR_MILLA
 
 #sale por pantalla
