@@ -1,11 +1,9 @@
 """Muestra la temperatura mínima"""
 
-dias = int(input("Numero de dias: ")) # dias que se van a registrar
+dias = int(input("Numero de dias: "))
 
 minima = 0
 dia = 1
-
-#se repite mientras queden dias por registrar
 while dia <= dias:
 
     temperatura = float(input(f" dia {dia}: "))
@@ -14,5 +12,4 @@ while dia <= dias:
         minima = temperatura
 
     dia +=1
-
 print("Temperatura mínima:", minima)
