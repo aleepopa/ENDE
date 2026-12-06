@@ -8,7 +8,7 @@
 |Carpeta |Contenido          |
 |--------|-------------------|
 |UT01/   |Ejercicios unidad 1|
-|UT02/   |Ejercicios unidad 2|
+|UT02/   |Ejercicios unidad 2 - rama prueba|
 
 ## Cómo ejecutar los ejercicios
 
