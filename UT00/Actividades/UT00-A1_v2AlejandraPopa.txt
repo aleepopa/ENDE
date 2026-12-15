@@ -1,0 +1,49 @@
+﻿//función para calcular la suma
+Función Suma (entero num1, entero num2) devuelve entero
+        resultado <-(num1+num2)
+        retornar resultado
+Fin Función
+
+
+//función para calcular resta
+Función Resta (entero num1, entero num2) devuelve entero
+        resultado <-(num1-num2)
+        retornar resultado
+Fin Función
+
+
+//función para calcular multiplicación
+Función Multiplicación (entero num1, entero num2) devuelve entero
+        resultado <-(num1*num2)
+        retornar resultado
+Fin Función
+
+
+Procedimiento División (num1, num2)
+        si (num2=0) entonces
+                imprimir ("El resultado de la división es ∞ ")
+        si no 
+imprimir ( num1 div num2)
+        fin si
+Fin Procedimiento
+
+
+//programa principal
+inicio
+        entero num1
+        entero num2
+
+
+        imprimir ("Escribe el primer número: ")
+        leer(num1)
+        imprimir ("Escribe el segundo número: ")
+        leer(num2)
+
+
+        imprimir ("El resultado de la suma es " + (num1 + num2))
+        imprimir ("El resultado de la resta es " + (num1 -  num2))
+        imprimir ("El resultado de la multiplicación es " + (num1 * num2))
+        imprimir ( "El resultado de la división es " + (num1 div num2))
+
+
+fin

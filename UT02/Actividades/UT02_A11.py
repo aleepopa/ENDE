@@ -10,9 +10,9 @@ empates = 0
 
 
 
-MENU = ("1. Piedra  "
-        "2. Papel  "
-        "3. Tijera")
+MENU = ("""1. Piedra  
+2. Papel  
+3. Tijera""")
 
 opcion = ""
 while victoria_usuario < 3 and victoria_maquina < 3:
